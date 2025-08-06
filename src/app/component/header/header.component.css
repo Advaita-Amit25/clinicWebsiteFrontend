@@ -1,0 +1,86 @@
+/* Add transitions for smooth toggle */
+/* Make the header fixed at the top */
+
+
+.transition-all {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Initial state for menu */
+.opacity-0 {
+    opacity: 0;
+}
+
+.invisible {
+    visibility: hidden;
+}
+
+/* Visible state for menu */
+.opacity-100 {
+    opacity: 1;
+}
+
+.visible {
+    visibility: visible;
+}
+
+/* Adjust dropdown visibility on hover (desktop) */
+.group:hover .absolute {
+    visibility: visible;
+    opacity: 1;
+    max-height: 1000px; /* Allow space for dropdown items */
+    z-index: 9999; /* Ensure dropdown appears in front of other content */
+}
+
+/* Mobile menu transition */
+.md\\:hidden ul {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+    z-index: 9999; /* Ensure mobile menu is above other content */
+}
+
+.md\\:hidden ul.block {
+    max-height: 500px; /* Adjust the height for mobile */
+}
+
+/* Adjust spacing between navigation links */
+.md\\:flex {
+    justify-content: space-evenly; /* Distribute links evenly */
+    align-items: center;
+}
+
+/* Add some padding to navigation links */
+.md\\:flex ul li a {
+    padding: 10px 15px; /* Adjust padding for better spacing */
+}
+
+/* Adjust spacing for mobile links */
+.md\\:hidden ul li a {
+    padding: 12px 15px; /* Adjust padding for better spacing on mobile */
+}
+
+/* Ensure dropdown appears in front of other content */
+.navbar .absolute {
+    z-index: 9999; /* Make sure dropdown is in front */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #2F855A;
+    color: white;
+    padding: 10px 0;
+    visibility: hidden;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: visibility 0.3s, opacity 0.3s, max-height 0.3s;
+}
+
+/* Ensure that when hovering over the parent, the dropdown is visible */
+.navbar .relative:hover .absolute {
+    visibility: visible;
+    opacity: 1;
+    max-height: 500px; /* Allow space for the dropdown */
+    z-index: 9999; /* Ensure it appears above other elements */
+}
+

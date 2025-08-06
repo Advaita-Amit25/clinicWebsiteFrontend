@@ -1,0 +1,54 @@
+<app-navbar></app-navbar>
+<div class="flex justify-center items-center min-h-screen bg-gray-100 p-4">
+    <div class="w-full max-w-lg bg-red-50 shadow-lg rounded-lg p-6">
+        <div class="flex justify-center mb-4">
+            <img src="../../../assets/logo.jpg" alt="Logo" class="w-20 h-20">
+        </div>
+        <h1 class="text-2xl font-semibold text-center mb-6">Register Here</h1>
+
+        <form (ngSubmit)="formSubmit()" class="space-y-4">
+            <!-- Username -->
+            <mat-form-field class="w-full">
+                <mat-label>Username</mat-label>
+                <input required [(ngModel)]="User.username" name="username" type="text" matInput placeholder="Enter Username">
+                <mat-hint>Username Must be unique</mat-hint>
+            </mat-form-field>
+            
+            <!-- Password -->
+            <mat-form-field class="w-full" >
+                <mat-label>Password</mat-label>
+                <input required [(ngModel)]="User.password" name="password" type="password" matInput placeholder="Enter Password">
+            </mat-form-field>
+            
+            <!-- FirstName -->
+            <mat-form-field class="w-full" >
+                <mat-label>Firstname</mat-label>
+                <input required [(ngModel)]="User.firstName" name="firstName" type="text" matInput placeholder="Enter Here">
+            </mat-form-field>
+            
+            <!-- LastName -->
+            <mat-form-field class="w-full" >
+                <mat-label>Lastname</mat-label>
+                <input required [(ngModel)]="User.lastName" name="lastName" type="text" matInput placeholder="Enter Here">
+            </mat-form-field>
+            
+            <!-- Email -->
+            <mat-form-field class="w-full" >
+                <mat-label>Email</mat-label>
+                <input required [(ngModel)]="User.email" name="email" type="email" matInput placeholder="Enter Here">
+            </mat-form-field>
+            
+            <!-- Phone -->
+            <mat-form-field class="w-full" >
+                <mat-label>Phone</mat-label>
+                <input [(ngModel)]="User.phone" name="phone" type="number" matInput placeholder="Enter Here">
+            </mat-form-field>
+            
+            <!-- Buttons -->
+            <div class="flex justify-center space-x-4">
+                <button type="submit" mat-raised-button color="primary">Register</button>
+                <button type="reset" mat-raised-button color="accent">Clear</button>
+            </div>
+        </form>
+    </div>
+</div>

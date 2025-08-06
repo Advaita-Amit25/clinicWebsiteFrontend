@@ -1,0 +1,92 @@
+<div class="min-h-screen flex items-center justify-center bg-gray-50">
+    <div class="w-full max-w-lg bg-white p-6 rounded-lg shadow-lg">
+      <h2 class="text-2xl font-bold text-center mb-6">Add Product</h2>
+  
+      <form #productForm="ngForm" (ngSubmit)="submitProduct()">
+        
+        <!-- Name -->
+        <div class="mb-4">
+          <label for="name" class="block text-gray-700">Product Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            [(ngModel)]="product.name"
+            #name="ngModel"
+            required
+            class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+            placeholder="Enter product name"
+          />
+          <small *ngIf="name.invalid && name.touched" class="text-red-500">
+            Name is required
+          </small>
+        </div>
+  
+        <!-- Short Description -->
+        <div class="mb-4">
+          <label for="shortDescription" class="block text-gray-700">Short Description</label>
+          <input
+            type="text"
+            id="shortDescription"
+            name="shortDescription"
+            [(ngModel)]="product.shortDescription"
+            class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+            placeholder="Enter short description"
+          />
+        </div>
+  
+        <!-- Detail Description -->
+        <div class="mb-4">
+          <label for="detailDescription" class="block text-gray-700">Detail Description</label>
+          <textarea
+            id="detailDescription"
+            name="detailDescription"
+            [(ngModel)]="product.detailDescription"
+            class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+            placeholder="Enter detail description"
+          ></textarea>
+        </div>
+  
+        <!-- Price -->
+        <div class="mb-4">
+          <label for="price" class="block text-gray-700">Price</label>
+          <input
+            type="number"
+            id="price"
+            name="price"
+            [(ngModel)]="product.price"
+            #price="ngModel"
+            required
+            class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+            placeholder="Enter price"
+          />
+          <small *ngIf="price.invalid && price.touched" class="text-red-500">
+            Price is required
+          </small>
+        </div>
+  
+        <!-- File Upload -->
+        <div class="mb-4">
+          <label for="file" class="block text-gray-700">Upload Image</label>
+          <input
+            type="file"
+            id="file"
+            (change)="onFileSelect($event)"
+            class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+          />
+          <small *ngIf="selectedFileError" class="text-red-500">Please select an image file.</small>
+        </div>
+  
+        <!-- Submit Button -->
+        <button
+          type="submit"
+          class="w-full bg-blue-500 text-white py-2 rounded-md hover:bg-blue-600"
+          [disabled]="productForm.invalid || !selectedFile"
+        >
+          Submit
+        </button>
+  
+      </form>
+    </div>
+  </div>
+  

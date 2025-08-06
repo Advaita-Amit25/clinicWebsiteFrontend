@@ -1,0 +1,13 @@
+/* External CSS for highlighting keywords */
+.highlight {
+    background-color: #e9d8fd; /* Light purple background */
+    padding: 0.2em 0.4em;
+    border-radius: 4px;
+    font-weight: 500;
+    color: #6b46c1; /* Purple text color */
+}
+
+section {
+    scroll-margin-top: 80px; /* Adjust this based on navbar height */
+  }
+  

@@ -1,0 +1,175 @@
+<header class="fixed top-0 left-0 w-full bg-purple z-50 shadow-md ">
+  <!-- Upper Header (Desktop Only) -->
+  <div  class="hidden md:flex justify-between items-center bg-sky-950 text-white py-2 px-6">
+    <!-- Left Section: Logo and Clinic Name -->
+    <div class="flex flex-col items-start space-y-2">
+      <div class="flex items-center space-x-4">
+        <img src="assets/HomMed.jpg" alt="Logo" class="h-[90px] w-auto rounded-lg shadow-xl">
+        <div>
+          <span class="text-2xl font-serif font-bold ">HomMed</span>
+          <p class="text-sm text-gray-300">Dr. Iqbal's Homeopathy Clinic</p>
+        </div>
+      </div>
+    </div>
+    <!-- Right Section: Contact Info and Buttons -->
+    <div class="flex items-center space-x-6">
+      <!-- Contact Info -->
+      <div class="flex items-center space-x-2">
+        <span class="material-icons">phone</span>
+        <span>+91 8707868504</span>
+      </div>
+      <div class="flex items-center space-x-2">
+        <span class="material-icons">email</span>
+        <span>infoyourclinic.com</span>
+      </div>
+      <!-- Buttons -->
+      <button routerLink="/login" class="bg-sky-400 hover:bg-sky-600 text-white py-1 px-4 rounded-md shadow-lg">
+        Login
+      </button>
+      <button routerLink="/register" class="bg-sky-400 hover:bg-sky-600 text-white py-1 px-4 rounded-md shadow-lg">
+        Register
+      </button>
+      <button routerLink="/appointment" class="bg-sky-400 hover:bg-sky-600 text-white py-1 px-4 rounded-md shadow-lg">
+        Appointment
+      </button>
+    </div>
+  </div>
+  <div class="w-full border-t border-gray-300"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="bg-sky-400 text-white">
+    <div class="container mx-auto px-6">
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex justify-evenly  items-center py-3">
+
+        <!-- Menu Links -->
+        <ul class="flex space-x-[120px]">
+          <li><a routerLink="/" class="hover:text-sky-900">Home</a></li>
+
+          <!-- About Dropdown -->
+          <li class="relative group">
+            <a class="hover:text-sky-900 cursor-pointer">About Us</a>
+            <ul
+              class="absolute left-0 hidden bg-purple-100 text-purple-900 px-2 py-1 rounded-md top-full group-hover:flex group-hover:flex-col shadow-md">
+              <li class="border-b border-purple-300">
+                <a routerLink="/about/clinic"
+                  class="block py-[5px] px-[30px] bg-purple-200 hover:bg-purple-300 rounded-t-md">
+                  About Clinic
+                </a>
+              </li>
+              <li class="border-b border-purple-300">
+                <a routerLink="/about/doctor" class="block py-[5px] px-[30px] bg-purple-200 hover:bg-purple-300">
+                  About Doctor
+                </a>
+              </li>
+              <li>
+                <a routerLink="/about/vision"
+                  class="block py-[5px] px-[30px] bg-purple-200 hover:bg-purple-300 rounded-b-md">
+                  About Vision
+                </a>
+              </li>
+            </ul>
+          </li>
+
+
+          <!-- Homeopathy Dropdown -->
+          <li class="relative group">
+            <a class="hover:text-sky-900 cursor-pointer">Homeopathy</a>
+            <ul
+              class="absolute left-0 hidden bg-purple-100 text-purple-900 px-2 py-1 rounded-md top-full group-hover:flex group-hover:flex-col shadow-md">
+              <li class="border-b border-purple-300">
+                <a routerLink="/pages/disease"
+                  class="block py-[5px] px-[30px] bg-purple-200 hover:bg-purple-300 rounded-t-md">
+                  About Homeopathy
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Explore Dropdown -->
+          <li class="relative group">
+            <a class="hover:text-sky-900 cursor-pointer">Explore</a>
+            <ul
+              class="absolute left-0 hidden bg-purple-100 text-purple-900 px-2 py-1 rounded-md top-full group-hover:flex group-hover:flex-col shadow-md">
+              <li class="border-b border-purple-300">
+                <a routerLink="/case-studies"
+                  class="block py-[5px] px-[30px] bg-purple-200 hover:bg-purple-300 rounded-t-md">
+                  Case Studies
+                </a>
+              </li>
+              <li class="border-b border-purple-300">
+                <a routerLink="/blogs" class="block py-[5px] px-[30px] bg-purple-200 hover:bg-purple-300">
+                  Blogs
+                </a>
+              </li>
+              <li class="border-b border-purple-300">
+                <a routerLink="/products" class="block py-[5px] px-[30px] bg-purple-200 hover:bg-purple-300">
+                  Products
+                </a>
+              </li>
+              <li class="border-b border-purple-300">
+                <a routerLink="/testimonials" class="block py-[5px] px-[30px] bg-purple-200 hover:bg-purple-300">
+                  Testimonials
+                </a>
+              </li>
+              <li>
+                <a routerLink="/videos" class="block py-[5px] px-[30px] bg-purple-200 hover:bg-purple-300 rounded-b-md">
+                  Videos
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li><a routerLink="/about/vision" class="hover:text-sky-900">vision</a></li>
+
+          <li><a href="javascript:void(0);" (click)="scrollToFooter()" class="hover:text-sky-900">Contact</a></li>
+
+        </ul>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <div class="flex md:hidden justify-between items-center py-3">
+        <!-- Logo -->
+        <div class="flex items-center space-x-3">
+          <img src="assets/logo.png" alt="Logo" class="h-8 w-auto">
+          <span class="text-lg font-bold text-white">Your Clinic</span>
+        </div>
+        <!-- Menu Icon -->
+        <button (click)="toggleMenu()" class="text-white focus:outline-none">
+          <span class="material-icons">menu</span>
+        </button>
+      </div>
+
+      <!-- Dropdown Menu (Mobile Only) -->
+      <ul [ngClass]="{'block': isMenuOpen, 'hidden': !isMenuOpen}"
+        class="flex flex-col space-y-3 bg-green-600 text-white px-4 py-2 rounded-md md:hidden">
+        <li><a routerLink="/" class="block py-2 px-4 hover:bg-green-700 rounded-md">Home</a></li>
+        <li><a routerLink="/about/clinic" class="block py-2 px-4 hover:bg-green-700 rounded-md">About Clinic</a></li>
+        <li><a routerLink="/about/doctor" class="block py-2 px-4 hover:bg-green-700 rounded-md">About Doctor</a></li>
+        <li><a routerLink="/about/vision" class="block py-2 px-4 hover:bg-green-700 rounded-md">About Vision</a></li>
+        <li><a routerLink="/homeopathy" class="block py-2 px-4 hover:bg-green-700 rounded-md">Homeopathy</a></li>
+        <li><a routerLink="/case-studies" class="block py-2 px-4 hover:bg-green-700 rounded-md">Case Studies</a></li>
+        <li><a routerLink="/blogs" class="block py-2 px-4 hover:bg-green-700 rounded-md">Blogs</a></li>
+        <li><a routerLink="/products" class="block py-2 px-4 hover:bg-green-700 rounded-md">Products</a></li>
+        <li><a routerLink="/testimonials" class="block py-2 px-4 hover:bg-green-700 rounded-md">Testimonials</a></li>
+        <li><a routerLink="/videos" class="block py-2 px-4 hover:bg-green-700 rounded-md">Videos</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Mobile Action Buttons -->
+  <div class="fixed bottom-0 left-0 right-0 flex justify-around bg-white shadow-md py-2 md:hidden">
+    <button routerLink="/login" class="flex flex-col items-center text-blue-500">
+      <span class="material-icons">login</span>
+      <span class="text-xs">Login</span>
+    </button>
+    <button routerLink="/register" class="flex flex-col items-center text-green-500">
+      <span class="material-icons">person_add</span>
+      <span class="text-xs">Register</span>
+    </button>
+    <button routerLink="/appointment" class="flex flex-col items-center text-yellow-500">
+      <span class="material-icons">event</span>
+      <span class="text-xs">Appointment</span>
+    </button>
+  </div>
+</header>

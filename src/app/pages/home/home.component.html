@@ -1,0 +1,425 @@
+<div class="min-h-screen">
+  <!-- Hero Section -->
+  <section class="relative bg-gray-200">
+    <img src="assets/covertemp.jpeg" alt="Clinic Image" class="w-full h-96 object-cover" />
+    <!-- <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+      <h1 class=" text-center text-white text-4xl font-bold" style="font-family: 'Playfair Display', serif;">
+        Dr. IQBAL`S HOMEOPATHY <br>
+        ..................
+        <br>
+        One of The Best Clinic in
+        <br> Kanpur
+      </h1>
+    </div> -->
+  </section>
+
+  <!-- About Clinic Section -->
+  <section class="py-12 px-6 md:px-20 bg-purple-100 flex flex-wrap md:flex-nowrap items-center">
+    <div class="md:w-1/2">
+      <img src="assets/clinicMain.JPG" alt="Clinic Image" alt="Clinic" class="rounded-lg shadow-lg" />
+    </div>
+    <div class="md:w-1/2 mt-6 md:mt-0 md:pl-10">
+      <div class="flex justify-center">
+        <h2 class="text-2xl font-bold mb-6 bg-purple-600 text-white py-2 px-4 rounded-lg border-2 border-purple-800">
+          About Our Clinic
+        </h2>
+      </div>
+      <p class="text-gray-700 mb-4" style="text-align: justify">
+        Welcome to <strong class="highlight-text">HomMed Clinic</strong>, your
+        trusted homeopathy clinic specializing in the treatment of thyroid
+        disorders, asthma, diabetes, PCOD, mental and physical issues, skin and
+        hair problems. We use
+        <strong class="highlight-text">high-quality, standard German-based medicines</strong>
+        to ensure effective and safe healing. Our clinic offers
+        <strong class="highlight-text">personalized treatment plans</strong>,
+        consultations, and counseling, combining the
+        <strong class="highlight-text">ancient wisdom of homeopathy with modern medical practices</strong>. We focus on
+        natural healing processes to restore your health and
+        well-being. Your privacy and comfort are our priority—<strong class="highlight-text">100% secure and
+          judgment-free</strong>. Trust in our dedicated care and innovative solutions to guide you
+        toward vitality and harmony.
+      </p>
+      <button class="text-blue-500 hover:underline" [routerLink]="'/about/clinic'">
+        See More...
+      </button>
+    </div>
+  </section>
+
+  <!-- About Doctor Section -->
+  <section class="py-12 px-6 md:px-20 bg-purple-200 flex flex-wrap md:flex-nowrap items-center">
+    <div class="md:w-1/2 order-2 md:order-1 mt-6 md:mt-0 md:pr-10">
+      <div class="flex justify-center">
+        <h2 class="text-2xl font-bold mb-6 bg-purple-600 text-white py-2 px-4 rounded-lg border-2 border-purple-800">
+          About The Doctor
+        </h2>
+      </div>
+      <p class="text-gray-700 mb-4">
+        Experience comprehensive healthcare guided by
+        <strong class="highlight-text">Dr. Iqbal Quasim</strong>, a
+        distinguished expert in holistic wellness. Armed with qualifications in
+        <strong class="highlight-text">B.H.M.S., B.Sc., and FCPH</strong>, Dr.
+        Iqbal seamlessly integrates traditional practices with modern
+        methodologies. As the founder and managing director of
+        <strong class="highlight-text">HomMed.in (IQBAL'S HOMOEOPATHIC CENTRE)</strong>, with <strong
+          class="highlight-text">6 years of experience</strong> in
+        homoeopathic practice, including critical care during the challenging
+        times of <strong class="highlight-text">COVID-19</strong>, Dr. Iqbal has
+        proven his dedication to patient well-being with a success rate of up to
+        <strong class="highlight-text">98%</strong>. He leads a compassionate
+        team committed to enhancing lives through personalized care and
+        innovative solutions. Welcome to a holistic approach that fosters
+        harmony and vitality in every aspect of your health journey.
+      </p>
+
+      <button class="text-blue-500 hover:underline" [routerLink]="'/about/doctor'">
+        See More...
+      </button>
+    </div>
+    <div class="md:w-1/2 order-1 md:order-2">
+      <img src="assets/doctorMain.JPG" alt="Doctor Image" alt="Doctor" class="rounded-lg shadow-lg" />
+    </div>
+  </section>
+
+  <!-- Vision Section -->
+  <section class="py-12 px-6 md:px-20 bg-purple-100">
+    <div class="flex justify-center">
+      <h2 class="text-2xl font-bold bg-purple-600 text-white py-2 px-4 rounded-lg border-2 border-purple-800">
+        OUR VISION
+      </h2>
+    </div>
+    
+    <p class="text-gray-700 text-center mt-4 mb-8">
+      Our vision is to bring the benefits of homeopathy to every household and ensure a healthier future for all.
+    </p>
+  
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 text-center">
+        <img src="assets/med2.png" alt="Natural Healing" class="mx-auto mb-4 w-16 h-16 object-contain" />
+        <h2 class="text-xl font-semibold mb-4">Natural Healing with Homeopathy</h2>
+        <p class="text-gray-700 mb-6">
+          Discover the power of nature in restoring balance to your health. At HomMed, we blend ancient homeopathic wisdom with modern medical advancements to provide personalized and effective solutions.
+        </p>
+        <div class="text-center">
+          <button class="text-blue-500 hover:underline" [routerLink]="'/about/vision'">See More</button>
+        </div>
+      </div>
+  
+      <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 text-center">
+        <img src="assets/med2.png" alt="Personalized Care" class="mx-auto mb-4 w-16 h-16 object-contain" />
+        <h2 class="text-xl font-semibold mb-4">Personalized Care for Your Well-being</h2>
+        <p class="text-gray-700 mb-6">
+          Your health is our priority. Our dedicated team offers customized treatments designed to support your unique needs. Trust in innovative solutions and compassionate care.
+        </p>
+        <div class="text-center">
+          <button class="text-blue-500 hover:underline" [routerLink]="'/about/vision'">See More</button>
+        </div>
+      </div>
+  
+      <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 text-center">
+        <img src="assets/med2.png" alt="Secure Consultation" class="mx-auto mb-4 w-16 h-16 object-contain" />
+        <h2 class="text-xl font-semibold mb-4">Safe, Secure & Judgment-Free Consultation</h2>
+        <p class="text-gray-700 mb-6">
+          Feel confident in sharing your health concerns. At HomMed, we ensure 100% privacy and a non-judgmental approach to your well-being, guided with utmost care and confidentiality.
+        </p>
+        <div class="text-center">
+          <button class="text-blue-500 hover:underline" [routerLink]="'/about/vision'">See More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <section class="py-12 px-6 md:px-20 bg-purple-200">
+    <div class="flex justify-center">
+      <h2 class="text-2xl font-bold mb-6 bg-purple-600 text-white py-2 px-4 rounded-lg border-2 border-purple-800">
+        Diseases We Cure
+      </h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div *ngFor="let disease of diseases"
+        class="bg-white p-6 rounded-lg shadow-md text-center cursor-pointer hover:bg-gray-100 transition duration-300">
+        <img [src]="disease.image" [alt]="disease.name" class="mx-auto mb-4 w-24 h-24 object-contain" />
+        <h3 class="text-xl font-semibold">
+          <a [routerLink]="['/pages/disease']" [fragment]="disease.route" class="text-purple-700 hover:underline">
+            {{ disease.name }}
+          </a>
+        </h3>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Diseases We Cure Section -->
+  <!-- <section class="py-12 px-6 md:px-20 bg-purple-200">
+    <div class="flex justify-center">
+      <h2 class="text-2xl font-bold mb-6 bg-purple-600 text-white py-2 px-4 rounded-lg border-2 border-purple-800">
+        Diseases We Cure
+      </h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow-md text-center" >
+        <img src="assets/diabetes.jpg"   alt="Diabetes" class="mx-auto mb-4 w-24 h-24 object-contain" />
+        <h3 class="text-xl font-semibold" >DIABETES</h3>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <img src="assets/Thyroid.jpg" alt="Thyroid" class="mx-auto mb-4 w-24 h-24 object-contain" />
+        <h3 class="text-xl font-semibold">THYROID</h3>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <img src="assets/Asthma.jpg" alt="Asthma" class="mx-auto mb-4 w-24 h-24 object-contain" />
+        <h3 class="text-xl font-semibold">ASTHMA</h3>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <img src="assets/allergic.png" alt="Skin Issues" class="mx-auto mb-4 w-24 h-24 object-contain" />
+        <h3 class="text-xl font-semibold">SKIN ISSUES</h3>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <img src="assets/HairFall.jpg" alt="Hair Issues" class="mx-auto mb-4 w-24 h-24 object-contain" />
+        <h3 class="text-xl font-semibold">HAIR ISSUES</h3>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <img src="assets/gyno.jpg" alt="PCOD" class="mx-auto mb-4 w-24 h-24 object-contain" />
+        <h3 class="text-xl font-semibold">PCOD</h3>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <img src="assets/Stress.jpg" alt="Mental Health" class="mx-auto mb-4 w-24 h-24 object-contain" />
+        <h3 class="text-xl font-semibold">MENTAL HEALTH</h3>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md text-center">
+        <img src="assets/MedicalHealth.jpg" alt="Others" class="mx-auto mb-4 w-24 h-24 object-contain" />
+        <h3 class="text-xl font-semibold">OTHERS</h3>
+      </div>
+    </div>
+    <div class="text-center mt-6">
+      <a href="/pages/disease" class="text-blue-500 hover:underline">View More</a>
+    </div>
+  </section> -->
+
+  <!-- Appointment Section -->
+  <section class="py-6 px-6 md:px-20 bg-pink-100 text-center">
+    <div class="overflow-hidden whitespace-nowrap">
+      <h2
+        class="text-2xl font-bold mb-6 bg-purple-600 text-white py-2 px-4 rounded-lg border-2 border-red-800 inline-block animate-marquee">
+        Book an Appointment
+      </h2>
+    </div>
+    <button class="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600">
+      <a href="/appointment">Book Now</a>
+    </button>
+  </section>
+
+  <!-- Online Consultancy -->
+<section class="py-8 px-6 md:px-20 bg-purple-100 flex flex-wrap md:flex-nowrap items-center section">
+  <!-- Left Side: Consultation Image -->
+  <div class="md:w-1/2 flex justify-center">
+    <img src="assets/onlineConsultation.PNG" alt="Online Consultation" class="rounded-lg shadow-lg max-h-64 object-contain img" />
+  </div>
+
+  <!-- Right Side: Content -->
+  <div class="md:w-1/2 md:pl-10 md:pr-32">
+    <div class="flex justify-center">
+      <h2 class="text-2xl font-bold mb-4 bg-blue-600 text-white py-2 px-4 rounded-lg border-2 border-blue-800">
+        Online Consultation
+      </h2>
+    </div>
+    <p class="text-gray-700 mb-3 text-justify">
+      Consult with our expert <strong>homeopathy doctors</strong> anytime, anywhere! Our 
+      <strong>online consultation</strong> allows you to receive professional advice from the comfort of your home. 
+      Just <strong>pay a minimal fee</strong>, and get personalized treatment plans and expert guidance.
+    </p>
+    <ul class="list-disc list-inside text-gray-700 mb-3">
+      <li>📞 Easy & secure online consultation</li>
+      <li>💳 Affordable & transparent pricing</li>
+      <li>👨‍⚕️ Expert homeopathy doctors available</li>
+      <li>🕒 Consult from anywhere, anytime</li>
+    </ul>
+    <button class="text-blue-500 hover:underline">
+      <a [routerLink]="'/online-consultation'">Get Consultation</a>
+    </button>
+  </div>
+</section>
+
+  
+
+  <!-- Case Study Section -->
+  <section class="py-12 px-6 md:px-20 bg-purple-200">
+    <h1 class="text-2xl font-bold mb-6 text-center">
+      <u>Our Case Studies </u>
+    </h1>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Case Study Card with YouTube Video -->
+      <div class="shadow-lg bg-gray-100 rounded-lg overflow-hidden">
+        <div class="w-full h-48">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/NX-Y_ny9y6A?si=iYS7wAK6RSNK4MbD"
+            title="Case Study Video" frameborder="0" allowfullscreen>
+          </iframe>
+        </div>
+        <div class="p-4">
+          <h3 class="text-lg font-bold">Case Study Title</h3>
+          <p class="text-gray-600">Short description of the case study.</p>
+          <button class="text-blue-500 hover:underline">
+            <a href="/case-study">See More</a>
+          </button>
+        </div>
+      </div>
+
+      <!-- Repeat similar cards for other case studies -->
+
+      <div class="shadow-lg bg-gray-100 rounded-lg overflow-hidden">
+        <div class="w-full h-48">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/YOUR_VIDEO_ID_2" title="Case Study Video"
+            frameborder="0" allowfullscreen>
+          </iframe>
+        </div>
+        <div class="p-4">
+          <h3 class="text-lg font-bold">Another Case Study</h3>
+          <p class="text-gray-600">Another description of the case study.</p>
+          <button class="text-blue-500 hover:underline">
+            <a href="/case-study">See More</a>
+          </button>
+        </div>
+      </div>
+      <div class="shadow-lg bg-gray-100 rounded-lg overflow-hidden">
+        <div class="w-full h-48">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/YOUR_VIDEO_ID_2" title="Case Study Video"
+            frameborder="0" allowfullscreen>
+          </iframe>
+        </div>
+        <div class="p-4">
+          <h3 class="text-lg font-bold">Another Case Study</h3>
+          <p class="text-gray-600">Another description of the case study.</p>
+          <button class="text-blue-500 hover:underline">
+            <a href="/case-study">See More</a>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- View All Case Studies Button -->
+    <div class="text-center mt-8">
+      <a href="/all-case-studies"
+        class="px-6 py-2 bg-blue-500 text-white font-bold rounded-lg shadow-md hover:bg-blue-600">
+        View All Case Studies
+      </a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="py-12 px-6 md:px-20 bg-purple-100">
+    <h2 class="text-2xl font-bold mb-6 text-center">Our Products</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Product Card -->
+      <div class="shadow-lg bg-gray-100 rounded-lg overflow-hidden">
+        <img
+          src="https://images.pexels.com/photos/13779105/pexels-photo-13779105.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+          alt="Product 1" class="w-full h-48 object-cover" />
+        <div class="p-4">
+          <h3 class="text-lg font-bold">Product Name</h3>
+          <p class="text-gray-600">Short description of the product.</p>
+          <button class="text-blue-500 hover:underline">
+            <a href="/products">See More</a>
+          </button>
+        </div>
+      </div>
+      <!-- Repeat similar cards for other products -->
+      <div class="shadow-lg bg-gray-100 rounded-lg overflow-hidden">
+        <img src="https://images.pexels.com/photos/6801173/pexels-photo-6801173.jpeg?auto=compress&cs=tinysrgb&w=600"
+          alt="Product 2" class="w-full h-48 object-contain" />
+        <div class="p-4">
+          <h3 class="text-lg font-bold">Product Name</h3>
+          <p class="text-gray-600">Short description of the product.</p>
+          <button class="text-blue-500 hover:underline">
+            <a href="/products">See More</a>
+          </button>
+        </div>
+      </div>
+      <div class="shadow-lg bg-gray-100 rounded-lg overflow-hidden">
+        <img
+          src="https://images.pexels.com/photos/11211050/pexels-photo-11211050.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+          alt="Product 3" class="w-full h-48 object-contain" />
+        <div class="p-4">
+          <h3 class="text-lg font-bold">Product Name</h3>
+          <p class="text-gray-600">Short description of the product.</p>
+          <button class="text-blue-500 hover:underline">
+            <a href="/products">See More</a>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-8">
+      <a href="/all-case-studies"
+        class="px-6 py-2 bg-blue-500 text-white font-bold rounded-lg shadow-md hover:bg-blue-600">
+        View All Products
+      </a>
+    </div>
+  </section>
+
+  <!-- Blogs Section -->
+  <section class="py-12 px-6 md:px-20 bg-purple-200">
+    <h2 class="text-2xl font-bold mb-6 text-center">Our Blogs</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Blog Card -->
+      <div class="shadow-lg bg-gray-100 rounded-lg overflow-hidden">
+        <img src="blog1.jpg" alt="Blog 1" class="w-full h-48 object-contain" />
+        <div class="p-4">
+          <h3 class="text-lg font-bold">Blog Title</h3>
+          <p class="text-gray-600">Short description of the blog.</p>
+          <button class="text-blue-500 hover:underline">
+            <a href="/blogs">See More</a>
+          </button>
+        </div>
+      </div>
+      <!-- Repeat similar cards for other blogs -->
+      <div class="shadow-lg bg-gray-100 rounded-lg overflow-hidden">
+        <img src="blog2.jpg" alt="Blog 2" class="absolute top-[50px] left-[50px] w-full h-full object-contain" />
+        <div class="p-4">
+          <h3 class="text-lg font-bold">Blog Title</h3>
+          <p class="text-gray-600">Short description of the blog.</p>
+          <button class="text-blue-500 hover:underline">
+            <a href="/blogs">See More</a>
+          </button>
+        </div>
+      </div>
+      <div class="shadow-lg bg-gray-100 rounded-lg overflow-hidden">
+        <img src="blog3.jpg" alt="Blog 3" class="w-full h-full object-contain" />
+        <div class="p-4">
+          <h3 class="text-lg font-bold">Blog Title</h3>
+          <p class="text-gray-600">Short description of the blog.</p>
+          <button class="text-blue-500 hover:underline">
+            <a href="/blogs">See More</a>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-8">
+      <a href="/all-case-studies"
+        class="px-6 py-2 bg-blue-500 text-white font-bold rounded-lg shadow-md hover:bg-blue-600">
+        View All blogs
+      </a>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-12 px-6 md:px-20 bg-purple-100">
+    <h2 class="text-2xl font-bold mb-6 text-center">Testimonials</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Testimonial Card -->
+      <div class="shadow-lg rounded-lg p-4">
+        <p class="text-gray-700 italic">
+          "The treatment I received here changed my life. Highly recommend!"
+        </p>
+        <div class="mt-4">
+          <h4 class="font-bold">- Customer Name</h4>
+        </div>
+      </div>
+      <!-- Repeat similar cards for other testimonials -->
+    </div>
+    <div class="text-center mt-6">
+      <button class="text-blue-500 hover:underline">
+        <a href="/testimonials">See More</a>
+      </button>
+    </div>
+  </section>
+</div>
+
+<router-outlet></router-outlet>

@@ -1,0 +1,107 @@
+<div class="min-h-screen flex items-center justify-center bg-gray-50">
+  <div class="w-full max-w-lg bg-white p-6 rounded-lg shadow-lg">
+    <h2 class="text-2xl font-bold text-center mb-6">Book Appointment</h2>
+
+    <form (ngSubmit)="bookAppointment()" #appointmentForm="ngForm">
+      <!-- Name Input -->
+      <div class="mb-4">
+        <label for="name" class="block text-gray-700">Name</label>
+        <input
+          type="text"
+          id="name"
+          class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+          [(ngModel)]="appointment.patientName"
+          name="name"
+          required
+          #nameInput="ngModel"
+        />
+        <p class="text-red-500 text-sm mt-1" *ngIf="nameInput.invalid && nameInput.touched">
+          Name is required.
+        </p>
+      </div>
+
+      <!-- Email Input -->
+      <div class="mb-4">
+        <label for="email" class="block text-gray-700">Email</label>
+        <input
+          type="email"
+          id="email"
+          class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+          [(ngModel)]="appointment.email"
+          name="email"
+          required
+          #emailInput="ngModel"
+        />
+        <p class="text-red-500 text-sm mt-1" *ngIf="emailInput.invalid && emailInput.touched">
+          Enter a valid email.
+        </p>
+      </div>
+
+      <!-- Phone Input -->
+      <div class="mb-4">
+        <label for="phone" class="block text-gray-700">Phone</label>
+        <input
+          type="tel"
+          id="phone"
+          class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+          [(ngModel)]="appointment.phone"
+          name="phone"
+          required
+          pattern="^[0-9]{10}$"
+          #phoneInput="ngModel"
+        />
+        <p class="text-red-500 text-sm mt-1" *ngIf="phoneInput.invalid && phoneInput.touched">
+          Enter a valid 10-digit phone number.
+        </p>
+      </div>
+
+      <!-- Date Picker -->
+      <div class="mb-4">
+        <label for="date" class="block text-gray-700">Date</label>
+        <input
+          type="date"
+          id="date"
+          class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+          [(ngModel)]="appointment.appointmentDate"
+          name="date"
+          required
+          (change)="getAvailableSlots()"
+          #dateInput="ngModel"
+        />
+        <p class="text-red-500 text-sm mt-1" *ngIf="dateInput.invalid && dateInput.touched">
+          Select a valid date.
+        </p>
+      </div>
+
+      <!-- Time Slot Dropdown -->
+      <div class="mb-4">
+        <label for="timeSlot" class="block text-gray-700">Select Time Slot</label>
+        <select
+          id="timeSlot"
+          class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-400"
+          [(ngModel)]="appointment.timeSlot"
+          name="timeSlot"
+          required
+          #slotInput="ngModel"
+        >
+          <option value="" disabled>Select a slot</option>
+          <option *ngFor="let slot of availableSlots" [value]="slot">
+            {{ slot }}
+          </option>
+        </select>
+        <p class="text-red-500 text-sm mt-1" *ngIf="slotInput.invalid && slotInput.touched">
+          Please select a time slot.
+        </p>
+      </div>
+
+      <!-- Submit Button -->
+      <button
+        type="submit"
+        class="w-full bg-blue-500 text-white py-2 rounded-md hover:bg-blue-600"
+        [disabled]="appointmentForm.invalid"
+      >
+        Book Appointment
+      </button>
+    </form>
+  </div>
+</div>

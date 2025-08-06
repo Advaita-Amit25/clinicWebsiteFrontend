@@ -1,0 +1,38 @@
+<div class="container mx-auto p-6">
+  <h2 class="text-2xl font-bold text-center mb-6">Our Products</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div *ngFor="let product of products" class="bg-white shadow-lg rounded-lg overflow-hidden">
+      <div class="p-4">
+        <h3 class="text-xl font-bold text-gray-800">{{ product.name }}</h3>
+
+        <!-- Use the getImageUrl method to resolve the image path -->
+        <img *ngIf="product.imagePath" 
+             [src]="getImageUrl(product.imagePath)" 
+             alt="Product Image"
+             class="w-full h-48 object-cover rounded-md" />
+
+        <p class="text-gray-600 mt-2">{{ product.shortDescription }}</p>
+        <p class="text-gray-700 mt-2">{{ product.detailDescription }}</p>
+        <p class="text-lg font-semibold text-green-700 mt-2">₹{{ product.price }}</p>
+
+        <a [href]="getWhatsAppLink(product)" target="_blank" 
+           class="mt-4 inline-block bg-green-500 text-white px-4 py-2 rounded-md hover:bg-green-600">
+          Buy on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pagination Controls -->
+  <div class="text-center mt-6">
+    <button (click)="prevPage()" [disabled]="page === 0" 
+            class="px-4 py-2 bg-gray-300 rounded-md mr-2">
+      Previous
+    </button>
+    <button (click)="nextPage()" [disabled]="page === totalPages - 1" 
+            class="px-4 py-2 bg-gray-300 rounded-md">
+      Next
+    </button>
+  </div>
+</div>
